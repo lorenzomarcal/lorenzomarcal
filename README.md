@@ -1,6 +1,6 @@
 <p align="right"><b>English</b> &nbsp;|&nbsp; <a href="https://github.com/lorenzomarcal/lorenzomarcal/tree/main/pt-BR">Português</a></p>
 
-<img width="100%" src="./assets/capa-en.svg" alt="Lorenzo Marçal — back-end developer in training. Building: Mirante. Studying: PostgreSQL, APIs, Docker. Base: Python, Rust, TypeScript." />
+<img width="100%" src="./assets/capa-en.svg" alt="Mirante's island drops from the top of the screen and answers: Lorenzo Marçal made me. He studies back-end in Guarulhos, Brazil, built me with Rust, Tauri, React and TypeScript and is now learning PostgreSQL, APIs and Docker." />
 
 ## Projects
 

@@ -1,6 +1,6 @@
 <p align="right"><a href="https://github.com/lorenzomarcal">English</a> &nbsp;|&nbsp; <b>Português</b></p>
 
-<img width="100%" src="../assets/capa-pt.svg" alt="Lorenzo Marçal — dev back-end em formação. Construindo: Mirante. Estudando: PostgreSQL, APIs, Docker. Base: Python, Rust, TypeScript." />
+<img width="100%" src="../assets/capa-pt.svg" alt="A ilha do Mirante desce do topo da tela e responde: quem me fez foi o Lorenzo Marçal. Ele estuda back-end em Guarulhos, SP, me construiu em Rust, Tauri, React e TypeScript e agora está aprendendo PostgreSQL, APIs e Docker." />
 
 ## Projetos
 
