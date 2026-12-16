@@ -97,17 +97,7 @@ class Lorenzo:
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <h3>🛰️ <a href="https://github.com/lorenzomarcal/mirante">Mirante</a></h3>
-      <p>Personal assistant for Windows that lives at the top of the screen: voice, second brain, WhatsApp, e-mail, portfolio, music, browser and PC control.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-        <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      </p>
-    </td>
-    <td valign="top" width="50%">
+    <td valign="top">
       <h3>💰 <a href="https://github.com/lorenzomarcal/FinanceApp">FinanceApp</a></h3>
       <p>Personal finance tracker with an investment portfolio and real-time B3 (Brazilian stock exchange) quotes — my first full back-end project.</p>
       <p>
