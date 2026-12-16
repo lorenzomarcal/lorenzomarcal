@@ -1,27 +1,157 @@
-<p align="right"><a href="https://github.com/lorenzomarcal">English</a> &nbsp;|&nbsp; <b>Português</b></p>
+<p align="center">
+  <a href="https://github.com/lorenzomarcal">🇺🇸 English</a> &nbsp;|&nbsp; <b>🇧🇷 Português</b>
+</p>
 
-<img width="100%" src="../assets/capa-pt.svg" alt="A ilha do Mirante desce do topo da tela e responde: quem me fez foi o Lorenzo Marçal. Ele estuda back-end em Guarulhos, SP, me construiu em Rust, Tauri, React e TypeScript e agora está aprendendo PostgreSQL, APIs e Docker." />
+<!-- ===================== CABEÇALHO ===================== -->
+<p align="center">
+  <img width="100%" src="../assets/header-pt.svg" alt="GET /api/v1/devs/lorenzo → 200 OK — Lorenzo Marçal, dev back-end em formação" />
+</p>
 
-## Projetos
+<p align="center">
+  <a href="mailto:lorenzomaarcal03@gmail.com"><img src="https://img.shields.io/badge/E--mail-lorenzomaarcal03%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=1E3A8A" alt="E-mail" /></a>
+  <a href="https://github.com/lorenzomarcal"><img src="https://img.shields.io/github/followers/lorenzomarcal?style=for-the-badge&logo=github&logoColor=60A5FA&label=Seguidores&labelColor=1E3A8A&color=0B1120" alt="Seguidores no GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lorenzomarcal&style=for-the-badge&color=0B1120&label=VISITAS" alt="Visitas no perfil" />
+</p>
 
-<a href="https://github.com/lorenzomarcal/mirante"><img width="100%" src="https://raw.githubusercontent.com/lorenzomarcal/mirante/main/docs/img/resumo.gif" alt="Mirante mostrando o resumo do dia: tempo, carteira, notícias e WhatsApp" /></a>
+<br/>
 
-### [Mirante](https://github.com/lorenzomarcal/mirante)
+<p align="center">
+  <img src="../assets/terminal.svg" width="640" alt="Terminal animado mostrando a stack de back-end do Lorenzo" />
+</p>
 
-Assistente pessoal para Windows que mora no topo da tela. Desce quando o mouse chega lá em cima: você fala e ele faz, no WhatsApp, no e-mail, na carteira, na música, no navegador e no próprio PC.
+<br/>
 
-`Rust` `Tauri 2` `React 19` `TypeScript`
+<!-- ===================== SOBRE MIM ===================== -->
+## 🧑‍💻 Sobre mim
 
-### [FinanceApp](https://github.com/lorenzomarcal/FinanceApp)
+```python
+class Lorenzo:
+    def __init__(self):
+        self.nome      = "Lorenzo Marçal"
+        self.papel     = "Estudante de Back-end"
+        self.local     = "Guarulhos-SP, Brasil"
+        self.estudando = ["Python", "JavaScript", "PostgreSQL", "Docker",
+                          "APIs REST", "Segurança", "Automação", "IA"]
+        self.objetivo  = "Construir sistemas back-end seguros e escaláveis"
 
-Controle financeiro pessoal: ganhos, gastos, reserva de emergência e carteira de ações e FIIs com cotação real da B3. Meu primeiro projeto back-end completo.
+    def lema(self):
+        return "Aprender construindo — um projeto de cada vez."
+```
 
-`Python` `Flask` `SQLite` `JavaScript`
+- 🎯 **Foco atual:** dominar o back-end com **Python**, criando APIs com banco de dados **PostgreSQL** rodando em **Docker**
+- ⚙️ **Interesse especial:** automação de processos e **inteligência artificial** aplicada a sistemas
+- 📫 **Fale comigo:** [lorenzomaarcal03@gmail.com](mailto:lorenzomaarcal03@gmail.com)
 
-## O que já sei e o que estou aprendendo
+<br/>
 
-<img width="100%" src="../assets/stack-pt.svg" alt="Stack. Já usei em projeto: Python, Flask, SQLite, JavaScript, HTML/CSS, Rust, Tauri, React, TypeScript, Git. Estudando agora: PostgreSQL, APIs REST com FastAPI, Docker, segurança (JWT, OWASP). Próximo: testes automatizados, CI/CD, deploy em nuvem." />
+<!-- ===================== TECNOLOGIAS ===================== -->
+## 🛠️ Stack
 
-## Contato
+<table align="center">
+  <tr>
+    <td align="center" width="170"><b>Linguagens</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Back-end & APIs</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,postman&theme=dark" alt="Flask, FastAPI, Node.js, Express, Postman" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Banco de dados</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps & ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vscode&theme=dark" alt="Docker, Linux, Git, GitHub, GitHub Actions, VS Code" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" alt="Next.js, React, Tailwind" /></td>
+  </tr>
+</table>
 
-Aberto para conversar sobre back-end, automação e projetos paralelos: [lorenzomaarcal03@gmail.com](mailto:lorenzomaarcal03@gmail.com)
+<br/>
+
+<!-- ===================== TRILHA ===================== -->
+## 🗺️ Trilha de estudos
+
+> Minha rota para virar dev back-end. Atualizo conforme avanço — ✅ concluído · 🟡 em andamento · 🔵 estudando · ⚪ próximo
+
+| | Etapa | O que estou aprendendo | Status |
+|:-:|---|---|:-:|
+| 🐍 | **Python** | Lógica, funções, POO, ambientes virtuais | 🟡 |
+| 🟨 | **JavaScript** | Fundamentos, assíncrono, Node.js | 🟡 |
+| 🌿 | **Git & GitHub** | Commits, branches, pull requests | 🟡 |
+| 🐘 | **PostgreSQL** | Modelagem, SQL, relacionamentos, índices | 🔵 |
+| 🔌 | **APIs REST** | FastAPI, rotas, validação, documentação | 🔵 |
+| 🐳 | **Docker** | Imagens, containers, Docker Compose | 🔵 |
+| 🔐 | **Segurança** | Autenticação, JWT, hash de senhas, OWASP Top 10 | 🔵 |
+| ⚙️ | **Automação** | Scripts, integrações, tarefas agendadas | 🔵 |
+| 🤖 | **IA** | APIs de LLM e IA aplicada ao back-end | 🔵 |
+| 🚀 | **Deploy & CI/CD** | Testes automatizados, GitHub Actions, nuvem | ⚪ |
+
+<br/>
+
+<!-- ===================== PROJETOS ===================== -->
+## 🚀 Projetos
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🛰️ <a href="https://github.com/lorenzomarcal/mirante">Mirante</a></h3>
+      <p>Assistente pessoal para Windows que mora no topo da tela: voz, segundo cérebro, WhatsApp, e-mail, carteira, música, navegador e PC.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      </p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>💰 <a href="https://github.com/lorenzomarcal/FinanceApp">FinanceApp</a></h3>
+      <p>Controle financeiro pessoal com carteira de investimentos e cotação real da B3 — meu primeiro projeto back-end completo.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- ===================== ESTATÍSTICAS ===================== -->
+## 📊 Atividade no GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lorenzomarcal&theme=tokyonight&hide_border=true&background=0B1120&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake.svg" />
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<br/>
+
+<!-- ===================== CONTATO ===================== -->
+## 🤝 Vamos conversar?
+
+<p align="center">
+  Estou aberto a trocar ideias, colaborar em projetos e conversar sobre <b>back-end</b>, <b>automação</b> e <b>IA</b>.
+</p>
+
+<p align="center">
+  <a href="mailto:lorenzomaarcal03@gmail.com"><img src="https://img.shields.io/badge/Mande_um_e--mail-0B1120?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Mande um e-mail" /></a>
+  <a href="https://github.com/lorenzomarcal?tab=repositories"><img src="https://img.shields.io/badge/Veja_meus_projetos-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA" alt="Veja meus projetos" /></a>
+</p>
+
+<p align="center"><i>"Todo especialista já foi um iniciante."</i> 💙</p>
+
+<!-- ===================== RODAPÉ ===================== -->
+<p align="center">
+  <img width="100%" src="../assets/footer-pt.svg" alt="Status: online · git:(main) · todos os checks passaram" />
+</p>
