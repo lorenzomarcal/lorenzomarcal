@@ -1,147 +1,27 @@
-<p align="center">
-  <b>🇺🇸 English</b> &nbsp;|&nbsp; <a href="https://github.com/lorenzomarcal/lorenzomarcal/tree/main/pt-BR">🇧🇷 Português</a>
-</p>
+<p align="right"><b>English</b> &nbsp;|&nbsp; <a href="https://github.com/lorenzomarcal/lorenzomarcal/tree/main/pt-BR">Português</a></p>
 
-<!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img width="100%" src="./assets/header.svg" alt="GET /api/v1/developers/lorenzo → 200 OK — Lorenzo Marçal, back-end developer in training" />
-</p>
+<img width="100%" src="./assets/capa-en.svg" alt="Lorenzo Marçal — back-end developer in training. Building: Mirante. Studying: PostgreSQL, APIs, Docker. Base: Python, Rust, TypeScript." />
 
-<p align="center">
-  <a href="mailto:lorenzomaarcal03@gmail.com"><img src="https://img.shields.io/badge/E--mail-lorenzomaarcal03%40gmail.com-0B1120?style=for-the-badge&logo=gmail&logoColor=60A5FA&labelColor=1E3A8A" alt="E-mail" /></a>
-  <a href="https://github.com/lorenzomarcal"><img src="https://img.shields.io/github/followers/lorenzomarcal?style=for-the-badge&logo=github&logoColor=60A5FA&label=Followers&labelColor=1E3A8A&color=0B1120" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lorenzomarcal&style=for-the-badge&color=0B1120&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+## Projects
 
-<br/>
+<a href="https://github.com/lorenzomarcal/mirante"><img width="100%" src="https://raw.githubusercontent.com/lorenzomarcal/mirante/main/docs/img/resumo.gif" alt="Mirante showing the daily summary: weather, portfolio, news and WhatsApp" /></a>
 
-<p align="center">
-  <img src="./assets/terminal-en.svg" width="640" alt="Animated terminal showing Lorenzo's back-end stack" />
-</p>
+### [Mirante](https://github.com/lorenzomarcal/mirante)
 
-<br/>
+A personal assistant for Windows that lives at the top of the screen. It drops down when the mouse reaches the top edge: you talk, and it acts on WhatsApp, e-mail, your portfolio, music, the browser and the PC itself.
 
-<!-- ===================== ABOUT ===================== -->
-## 🧑‍💻 About me
+`Rust` `Tauri 2` `React 19` `TypeScript`
 
-```python
-class Lorenzo:
-    def __init__(self):
-        self.name     = "Lorenzo Marçal"
-        self.role     = "Back-end Student"
-        self.location = "Guarulhos-SP, Brazil"
-        self.learning = ["Python", "JavaScript", "PostgreSQL", "Docker",
-                         "REST APIs", "Security", "Automation", "AI"]
-        self.goal     = "Build secure and scalable back-end systems"
+### [FinanceApp](https://github.com/lorenzomarcal/FinanceApp)
 
-    def motto(self):
-        return "Learn by building — one project at a time."
-```
+Personal finance tracker: income, expenses, an emergency fund and a stock portfolio with real B3 (Brazilian stock exchange) quotes. My first full back-end project.
 
-- 🎯 **Current focus:** mastering back-end with **Python**, building APIs backed by **PostgreSQL** and running on **Docker**
-- ⚙️ **Special interest:** process automation and **artificial intelligence** applied to real systems
-- 📫 **Reach me:** [lorenzomaarcal03@gmail.com](mailto:lorenzomaarcal03@gmail.com)
+`Python` `Flask` `SQLite` `JavaScript`
 
-<br/>
+## What I know and what I'm learning
 
-<!-- ===================== STACK ===================== -->
-## 🛠️ Stack
+<img width="100%" src="./assets/stack-en.svg" alt="Stack. Used in projects: Python, Flask, SQLite, JavaScript, HTML/CSS, Rust, Tauri, React, TypeScript, Git. Studying now: PostgreSQL, REST APIs with FastAPI, Docker, security (JWT, OWASP). Up next: automated tests, CI/CD, cloud deploy." />
 
-<table align="center">
-  <tr>
-    <td align="center" width="170"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,js,html,css&theme=dark" alt="Python, JavaScript, HTML, CSS" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Back-end & APIs</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs,express,postman&theme=dark" alt="Flask, FastAPI, Node.js, Express, Postman" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>DevOps & tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,linux,git,github,githubactions,vscode&theme=dark" alt="Docker, Linux, Git, GitHub, GitHub Actions, VS Code" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark" alt="Next.js, React, Tailwind" /></td>
-  </tr>
-</table>
+## Contact
 
-<br/>
-
-<!-- ===================== ROADMAP ===================== -->
-## 🗺️ Learning roadmap
-
-> My path to becoming a back-end developer. Updated as I progress — ✅ done · 🟡 in progress · 🔵 studying · ⚪ up next
-
-| | Step | What I'm learning | Status |
-|:-:|---|---|:-:|
-| 🐍 | **Python** | Logic, functions, OOP, virtual environments | 🟡 |
-| 🟨 | **JavaScript** | Fundamentals, async, Node.js | 🟡 |
-| 🌿 | **Git & GitHub** | Commits, branches, pull requests | 🟡 |
-| 🐘 | **PostgreSQL** | Data modeling, SQL, relationships, indexes | 🔵 |
-| 🔌 | **REST APIs** | FastAPI, routing, validation, documentation | 🔵 |
-| 🐳 | **Docker** | Images, containers, Docker Compose | 🔵 |
-| 🔐 | **Security** | Authentication, JWT, password hashing, OWASP Top 10 | 🔵 |
-| ⚙️ | **Automation** | Scripts, integrations, scheduled jobs | 🔵 |
-| 🤖 | **AI** | LLM APIs and AI applied to the back-end | 🔵 |
-| 🚀 | **Deploy & CI/CD** | Automated tests, GitHub Actions, cloud | ⚪ |
-
-<br/>
-
-<!-- ===================== PROJECTS ===================== -->
-## 🚀 Projects
-
-<table>
-  <tr>
-    <td valign="top">
-      <h3>💰 <a href="https://github.com/lorenzomarcal/FinanceApp">FinanceApp</a></h3>
-      <p>Personal finance tracker with an investment portfolio and real-time B3 (Brazilian stock exchange) quotes — my first full back-end project.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- ===================== ACTIVITY ===================== -->
-## 📊 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lorenzomarcal&theme=tokyonight&hide_border=true&background=0B1120&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/lorenzomarcal/lorenzomarcal/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
-<br/>
-
-<!-- ===================== CONTACT ===================== -->
-## 🤝 Let's talk
-
-<p align="center">
-  I'm open to exchanging ideas, collaborating on projects and talking about <b>back-end</b>, <b>automation</b> and <b>AI</b>.
-</p>
-
-<p align="center">
-  <a href="mailto:lorenzomaarcal03@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_e--mail-0B1120?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Send me an e-mail" /></a>
-  <a href="https://github.com/lorenzomarcal?tab=repositories"><img src="https://img.shields.io/badge/See_my_projects-0B1120?style=for-the-badge&logo=github&logoColor=60A5FA" alt="See my projects" /></a>
-</p>
-
-<p align="center"><i>"Every expert was once a beginner."</i> 💙</p>
-
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img width="100%" src="./assets/footer.svg" alt="Status: online · git:(main) · all checks passed" />
-</p>
+Open to talking about back-end, automation and side projects: [lorenzomaarcal03@gmail.com](mailto:lorenzomaarcal03@gmail.com)

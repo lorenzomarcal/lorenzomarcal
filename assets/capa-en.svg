@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Mirante's island drops from the top of the screen and answers: Lorenzo Marçal made me. He studies back-end in Guarulhos, Brazil, built me with Rust, Tauri, React and TypeScript and is now learning PostgreSQL, APIs and Docker.">
+  <title>Mirante's island drops from the top of the screen and answers: Lorenzo Marçal made me. He studies back-end in Guarulhos, Brazil, built me with Rust, Tauri, React and TypeScript and is now learning PostgreSQL, APIs and Docker.</title>
+  <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B4A5E"/><stop offset="1" stop-color="#1D2430"/></linearGradient><clipPath id="tela"><rect width="1200" height="440" rx="14"/></clipPath></defs>
+  <style>
+    text { font-family: 'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif; }
+    .ilha  { transform-origin: 600px 0; animation: ilha 12s cubic-bezier(.2,.85,.25,1) infinite; }
+    .c1 { animation: c1 12s ease infinite; } .c2 { animation: c2 12s ease infinite; } .c3 { animation: c3 12s ease infinite; }
+    .cursor { animation: cursor 12s cubic-bezier(.5,0,.3,1) infinite; }
+    .bar { transform-box: fill-box; transform-origin: center; animation: fala .9s ease-in-out infinite; }
+    @keyframes ilha { 0%, 9% { transform: scale(.26,.2); } 15%, 86% { transform: scale(1); } 93%, 100% { transform: scale(.26,.2); } }
+    @keyframes c1 { 0%, 15% { opacity: 0; } 18%, 83% { opacity: 1; } 86%, 100% { opacity: 0; } }
+    @keyframes c2 { 0%, 21% { opacity: 0; } 25%, 83% { opacity: 1; } 86%, 100% { opacity: 0; } }
+    @keyframes c3 { 0%, 29% { opacity: 0; transform: translateY(10px); } 34%, 83% { opacity: 1; transform: none; } 86%, 100% { opacity: 0; } }
+    @keyframes cursor { 0% { transform: translate(820px,360px); opacity: 1; } 9% { transform: translate(640px,6px); opacity: 1; } 13%, 100% { transform: translate(640px,6px); opacity: 0; } }
+    @keyframes fala { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { .ilha, .c1, .c2, .c3, .bar { animation: none; opacity: 1; transform: none; } .cursor { display: none; } }
+  </style>
+  <g clip-path="url(#tela)">
+    <rect width="1200" height="440" fill="url(#wall)"/>
+    <g class="ilha">
+      <rect x="150" y="-40" width="900" height="456" rx="44" fill="#000"/>
+      <g class="c1">
+        <rect x="190" y="40" width="70" height="70" rx="18" fill="#1C1C1E"/><rect class="bar" style="animation-delay:-0.00s" x="212" y="58" width="5" height="34" rx="2.5" fill="#F5F5F7"/><rect class="bar" style="animation-delay:-0.13s" x="221" y="58" width="5" height="34" rx="2.5" fill="#F5F5F7"/><rect class="bar" style="animation-delay:-0.26s" x="230" y="58" width="5" height="34" rx="2.5" fill="#F5F5F7"/><rect class="bar" style="animation-delay:-0.39s" x="239" y="58" width="5" height="34" rx="2.5" fill="#F5F5F7"/><rect class="bar" style="animation-delay:-0.52s" x="248" y="58" width="5" height="34" rx="2.5" fill="#F5F5F7"/>
+        <text x="290" y="68" font-size="25" fill="#8E8E93">Mirante <tspan fill="#636366">you: who made you?</tspan></text>
+      </g>
+      <text class="c2" x="290" y="104" font-size="34" font-weight="600" fill="#F5F5F7">Lorenzo made me.</text>
+      <g class="c3">
+        <rect x="190" y="146" width="820" height="230" rx="30" fill="#111"/>
+        <text x="230" y="208" font-size="40" font-weight="700" fill="#F5F5F7">Lorenzo Marçal</text>
+        <circle cx="240" cy="260" r="0"/>
+        <text x="230" y="268" font-size="27" fill="#C7C7CC">He studies back-end and lives in Guarulhos, Brazil.</text><text x="230" y="308" font-size="27" fill="#C7C7CC">He built me with Rust, Tauri, React and TypeScript.</text><text x="230" y="348" font-size="27" fill="#C7C7CC">Right now he's learning PostgreSQL, APIs and Docker.</text>
+        <circle cx="922" cy="200" r="6" fill="#30D158"/>
+        <text x="936" y="207" font-size="21" fill="#8E8E93">Ready</text>
+      </g>
+    </g>
+    <path class="cursor" d="M0 0V26l7-6 5 11 5-2-5-11h9z" fill="#fff" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+  </g>
+</svg>
